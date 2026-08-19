@@ -1,0 +1,41 @@
+import { ResumeData } from '../types/resume';
+import { DEFAULT_SECTION_ORDER } from '../config/constants';
+
+export const createEmptyResumeData = (): ResumeData => ({
+  updatedAt: new Date().toISOString(),
+  modeloEscolhido: 'classico',
+  corDestaque: '#2563eb',
+  tamanhoFonte: 'normal',
+  estiloFoto: 'circular',
+  secoesVisiveis: {
+    resumo: true,
+    objetivo: true,
+    experiencias: true,
+    formacao: true,
+    cursos: true,
+    habilidades: true,
+    idiomas: true,
+  },
+  ordemSecoes: [...DEFAULT_SECTION_ORDER],
+  dadosPessoais: {
+    nomeCompleto: '',
+    cargoProfissao: '',
+    telefone: '',
+    whatsapp: '',
+    email: '',
+    cep: '',
+    cidade: '',
+    estado: '',
+    endereco: '',
+    linkedin: '',
+    sitePortfolio: '',
+    foto: undefined,
+  },
+  objetivoProfissional: '',
+  resumoProfissional: '',
+  experiencias: [],
+  formacao: [],
+  cursos: [],
+  habilidades: [],
+  idiomas: [],
+});
